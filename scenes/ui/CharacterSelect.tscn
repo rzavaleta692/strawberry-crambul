@@ -1,21 +1,9 @@
-[gd_scene load_steps=6 format=3 uid="uid://character_select"]
+[gd_scene load_steps=5 format=3 uid="uid://character_select"]
 
 [ext_resource type="Script" path="res://scripts/CharacterSelect.gd" id="1_cs"]
 [ext_resource type="PackedScene" path="res://scenes/ui/MenuBackground.tscn" id="2_bg"]
 [ext_resource type="Texture2D" path="res://assets/sprites/ui/menu_scene.png" id="3_scene"]
 [ext_resource type="Texture2D" path="res://assets/sprites/ui/card.png" id="4_card"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBox_info"]
-bg_color = Color(0.99, 0.84, 0.89, 1)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.96, 0.59, 0.71, 1)
-content_margin_left = 12.0
-content_margin_top = 12.0
-content_margin_right = 12.0
-content_margin_bottom = 12.0
 
 [node name="CharacterSelect" type="Control"]
 layout_mode = 3
@@ -264,69 +252,4 @@ offset_right = 388.0
 offset_bottom = 336.0
 text = "← Volver"
 
-[node name="SheetPanel" type="Control" parent="."]
-visible = false
-layout_mode = 0
-offset_right = 640.0
-offset_bottom = 360.0
-
-[node name="Dim" type="ColorRect" parent="SheetPanel"]
-layout_mode = 0
-offset_right = 640.0
-offset_bottom = 360.0
-color = Color(0.2, 0.05, 0.15, 0.45)
-
-[node name="Sheet" type="PanelContainer" parent="SheetPanel"]
-layout_mode = 0
-offset_left = 48.0
-offset_top = 40.0
-offset_right = 592.0
-offset_bottom = 320.0
-
-[node name="Portrait" type="TextureRect" parent="SheetPanel/Sheet"]
-layout_mode = 2
-size_flags_horizontal = 0
-size_flags_vertical = 0
-custom_minimum_size = Vector2(144, 192)
-expand_mode = 1
-stretch_mode = 5
-
-[node name="Info" type="PanelContainer" parent="SheetPanel/Sheet"]
-layout_mode = 2
-size_flags_horizontal = 8
-size_flags_vertical = 0
-custom_minimum_size = Vector2(340, 208)
-theme_override_styles/panel = SubResource("StyleBox_info")
-
-[node name="VBox" type="VBoxContainer" parent="SheetPanel/Sheet/Info"]
-layout_mode = 2
-theme_override_constants/separation = 10
-
-[node name="NameLabel" type="Label" parent="SheetPanel/Sheet/Info/VBox"]
-layout_mode = 2
-theme_override_colors/font_color = Color(0.45, 0.12, 0.28, 1)
-text = "Nombre"
-autowrap_mode = 3
-
-[node name="AbilityLabel" type="Label" parent="SheetPanel/Sheet/Info/VBox"]
-layout_mode = 2
-theme_override_colors/font_color = Color(0.45, 0.12, 0.28, 1)
-text = "Habilidad"
-autowrap_mode = 3
-
-[node name="StoryLabel" type="Label" parent="SheetPanel/Sheet/Info/VBox"]
-layout_mode = 2
-theme_override_colors/font_color = Color(0.45, 0.12, 0.28, 1)
-text = "Breve historia"
-autowrap_mode = 3
-
-[node name="CloseButton" type="Button" parent="SheetPanel/Sheet"]
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 8
-custom_minimum_size = Vector2(120, 24)
-theme_type_variation = &"PillButton"
-text = "Volver"
-
 [connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]
-[connection signal="pressed" from="SheetPanel/Sheet/CloseButton" to="." method="_on_close_sheet_pressed"]

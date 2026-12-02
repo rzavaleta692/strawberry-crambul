@@ -5,6 +5,8 @@ extends Node
 var last_dead_character := ""
 # ID del personaje elegido en la selección ("character1", "character2" o "secret")
 var current_character := "character1"
+# Personaje cuya Hoja se está viendo (escena CharacterSheet)
+var sheet_character := "character1"
 
 func go_to(path: String) -> void:
 	# Por si se sale desde el menú de pausa
@@ -16,6 +18,10 @@ func go_to_main_menu() -> void:
 
 func go_to_character_select() -> void:
 	go_to("res://scenes/ui/CharacterSelect.tscn")
+
+func go_to_character_sheet(character_id: String) -> void:
+	sheet_character = character_id
+	go_to("res://scenes/ui/CharacterSheet.tscn")
 
 func go_to_level1() -> void:
 	go_to("res://scenes/levels/Level1.tscn")
