@@ -184,6 +184,116 @@ position = Vector2(4608, 128)
 texture = ExtResource("12_s7ois")
 centered = false
 
+[node name="Decor120" type="Sprite2D" parent="Decor" unique_id=2106839165]
+position = Vector2(5643, 33)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor121" type="Sprite2D" parent="Decor" unique_id=1931478440]
+position = Vector2(7641, 33)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor122" type="Sprite2D" parent="Decor" unique_id=1724328566]
+position = Vector2(8926, -351)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor123" type="Sprite2D" parent="Decor" unique_id=1017047535]
+position = Vector2(9512, -415)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor124" type="Sprite2D" parent="Decor" unique_id=355900638]
+position = Vector2(11347, -223)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor125" type="Sprite2D" parent="Decor" unique_id=1227283189]
+position = Vector2(11880, -447)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor126" type="Sprite2D" parent="Decor" unique_id=1971353871]
+position = Vector2(13271, -287)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor127" type="Sprite2D" parent="Decor" unique_id=1826969113]
+position = Vector2(14310, -671)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor128" type="Sprite2D" parent="Decor" unique_id=99071309]
+position = Vector2(15127, -511)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor129" type="Sprite2D" parent="Decor" unique_id=932120909]
+position = Vector2(15820, 2)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor130" type="Sprite2D" parent="Decor" unique_id=1440364388]
+position = Vector2(16894, 193)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor131" type="Sprite2D" parent="Decor" unique_id=530742]
+position = Vector2(17655, -735)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor132" type="Sprite2D" parent="Decor" unique_id=383367092]
+position = Vector2(18581, 33)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor133" type="Sprite2D" parent="Decor" unique_id=773732839]
+position = Vector2(19780, -415)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor134" type="Sprite2D" parent="Decor" unique_id=901836236]
+position = Vector2(20865, -863)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor135" type="Sprite2D" parent="Decor" unique_id=1643616882]
+position = Vector2(21684, -1023)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor136" type="Sprite2D" parent="Decor" unique_id=2069730092]
+position = Vector2(22554, -991)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor137" type="Sprite2D" parent="Decor" unique_id=107425374]
+position = Vector2(23093, -1087)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor138" type="Sprite2D" parent="Decor" unique_id=164202463]
+position = Vector2(23228, -1055)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor139" type="Sprite2D" parent="Decor" unique_id=109205418]
+position = Vector2(23717, -1023)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor140" type="Sprite2D" parent="Decor" unique_id=1179177701]
+position = Vector2(24228, -1023)
+texture = ExtResource("12_s7ois")
+centered = false
+
+[node name="Decor141" type="Sprite2D" parent="Decor" unique_id=1218625613]
+position = Vector2(24974, -1055)
+texture = ExtResource("12_s7ois")
+centered = false
+
 [node name="Decor18" type="Sprite2D" parent="Decor" unique_id=2109847009]
 position = Vector2(4384, 204)
 texture = ExtResource("13_rw0oh")
@@ -242,6 +352,24 @@ position = Vector2(1968, 256)
 [node name="Checkpoint3" parent="Checkpoints" unique_id=927056622 instance=ExtResource("17_bfo1x")]
 position = Vector2(3440, 192)
 
+[node name="Checkpoint4" parent="Checkpoints" unique_id=251767158 instance=ExtResource("17_bfo1x")]
+position = Vector2(10815, -32)
+
+[node name="Checkpoint7" parent="Checkpoints" unique_id=1602148072 instance=ExtResource("17_bfo1x")]
+position = Vector2(13798, -288)
+
+[node name="Checkpoint5" parent="Checkpoints" unique_id=1106997996 instance=ExtResource("17_bfo1x")]
+position = Vector2(16196, 160)
+
+[node name="Checkpoint6" parent="Checkpoints" unique_id=658382216 instance=ExtResource("17_bfo1x")]
+position = Vector2(18236, 384)
+
+[node name="Checkpoint8" parent="Checkpoints" unique_id=83754945 instance=ExtResource("17_bfo1x")]
+position = Vector2(20093, -512)
+
+[node name="Checkpoint9" parent="Checkpoints" unique_id=299339503 instance=ExtResource("17_bfo1x")]
+position = Vector2(23795, -928)
+
 [node name="Hazards" type="Node2D" parent="." unique_id=1480268035]
 
 [node name="Spikes_45_16" parent="Hazards" unique_id=1621275401 instance=ExtResource("18_86oi8")]
@@ -282,6 +410,162 @@ position = Vector2(3040, 288)
 
 [node name="Spikes_96_9" parent="Hazards" unique_id=2058239944 instance=ExtResource("18_86oi8")]
 position = Vector2(3072, 288)
+
+[node name="Spikes_96_10" parent="Hazards" unique_id=2073665564 instance=ExtResource("18_86oi8")]
+position = Vector2(4992, 449)
+
+[node name="Spikes_96_11" parent="Hazards" unique_id=1606324073 instance=ExtResource("18_86oi8")]
+position = Vector2(5312, 448)
+
+[node name="Spikes_96_12" parent="Hazards" unique_id=1620104881 instance=ExtResource("18_86oi8")]
+position = Vector2(5344, 448)
+
+[node name="Spikes_96_13" parent="Hazards" unique_id=423775422 instance=ExtResource("18_86oi8")]
+position = Vector2(5542, 288)
+
+[node name="Spikes_96_14" parent="Hazards" unique_id=639292906 instance=ExtResource("18_86oi8")]
+position = Vector2(5510, 288)
+
+[node name="Spikes_96_15" parent="Hazards" unique_id=117507146 instance=ExtResource("18_86oi8")]
+position = Vector2(5574, 288)
+
+[node name="Spikes_96_16" parent="Hazards" unique_id=185263185 instance=ExtResource("18_86oi8")]
+position = Vector2(6016, 160)
+
+[node name="Spikes_96_17" parent="Hazards" unique_id=14544924 instance=ExtResource("18_86oi8")]
+position = Vector2(6208, 576)
+
+[node name="Spikes_96_18" parent="Hazards" unique_id=837739010 instance=ExtResource("18_86oi8")]
+position = Vector2(6240, 576)
+
+[node name="Spikes_96_19" parent="Hazards" unique_id=453993992 instance=ExtResource("18_86oi8")]
+position = Vector2(6176, 544)
+
+[node name="Spikes_96_20" parent="Hazards" unique_id=1010270897 instance=ExtResource("18_86oi8")]
+position = Vector2(7520, 192)
+
+[node name="Spikes_96_21" parent="Hazards" unique_id=1275658248 instance=ExtResource("18_86oi8")]
+position = Vector2(7712, 576)
+
+[node name="Spikes_96_22" parent="Hazards" unique_id=1907294802 instance=ExtResource("18_86oi8")]
+position = Vector2(8200, 576)
+
+[node name="Spikes_96_23" parent="Hazards" unique_id=980693128 instance=ExtResource("18_86oi8")]
+position = Vector2(8232, 576)
+
+[node name="Spikes_96_24" parent="Hazards" unique_id=1242617516 instance=ExtResource("18_86oi8")]
+position = Vector2(8264, 576)
+
+[node name="Spikes_96_25" parent="Hazards" unique_id=560321105 instance=ExtResource("18_86oi8")]
+position = Vector2(9152, -64)
+
+[node name="Spikes_96_26" parent="Hazards" unique_id=1653842160 instance=ExtResource("18_86oi8")]
+position = Vector2(9184, -64)
+
+[node name="Spikes_96_27" parent="Hazards" unique_id=1762938194 instance=ExtResource("18_86oi8")]
+position = Vector2(9991, -193)
+
+[node name="Spikes_96_28" parent="Hazards" unique_id=308080939 instance=ExtResource("18_86oi8")]
+position = Vector2(10023, -193)
+
+[node name="Spikes_96_29" parent="Hazards" unique_id=603598068 instance=ExtResource("18_86oi8")]
+position = Vector2(10236, -192)
+
+[node name="Spikes_96_30" parent="Hazards" unique_id=995813746 instance=ExtResource("18_86oi8")]
+position = Vector2(10268, -192)
+
+[node name="Spikes_96_31" parent="Hazards" unique_id=678293179 instance=ExtResource("18_86oi8")]
+position = Vector2(10488, -192)
+
+[node name="Spikes_96_32" parent="Hazards" unique_id=1430452772 instance=ExtResource("18_86oi8")]
+position = Vector2(10456, -192)
+
+[node name="Spikes_96_33" parent="Hazards" unique_id=441492903 instance=ExtResource("18_86oi8")]
+position = Vector2(10880, 96)
+
+[node name="Spikes_96_34" parent="Hazards" unique_id=1894035125 instance=ExtResource("18_86oi8")]
+position = Vector2(10912, 96)
+
+[node name="Spikes_96_35" parent="Hazards" unique_id=320666882 instance=ExtResource("18_86oi8")]
+position = Vector2(10944, 96)
+
+[node name="Spikes_96_36" parent="Hazards" unique_id=1752554760 instance=ExtResource("18_86oi8")]
+position = Vector2(11807, -480)
+
+[node name="Spikes_96_37" parent="Hazards" unique_id=265951377 instance=ExtResource("18_86oi8")]
+position = Vector2(12127, -512)
+
+[node name="Spikes_96_41" parent="Hazards" unique_id=538510205 instance=ExtResource("18_86oi8")]
+position = Vector2(12354, 0)
+
+[node name="Spikes_96_43" parent="Hazards" unique_id=997714990 instance=ExtResource("18_86oi8")]
+position = Vector2(12855, -1)
+
+[node name="Spikes_96_44" parent="Hazards" unique_id=1963426387 instance=ExtResource("18_86oi8")]
+position = Vector2(13216, -96)
+
+[node name="Spikes_96_45" parent="Hazards" unique_id=837268026 instance=ExtResource("18_86oi8")]
+position = Vector2(13184, -96)
+
+[node name="Spikes_96_46" parent="Hazards" unique_id=1453209319 instance=ExtResource("18_86oi8")]
+position = Vector2(13152, -96)
+
+[node name="Spikes_96_47" parent="Hazards" unique_id=758870901 instance=ExtResource("18_86oi8")]
+position = Vector2(13120, -96)
+
+[node name="Spikes_96_48" parent="Hazards" unique_id=2037849603 instance=ExtResource("18_86oi8")]
+position = Vector2(13088, -96)
+
+[node name="Spikes_96_49" parent="Hazards" unique_id=2126716913 instance=ExtResource("18_86oi8")]
+position = Vector2(13056, -96)
+
+[node name="Spikes_96_50" parent="Hazards" unique_id=2024351665 instance=ExtResource("18_86oi8")]
+position = Vector2(12850, -384)
+
+[node name="Spikes_96_52" parent="Hazards" unique_id=1173375384 instance=ExtResource("18_86oi8")]
+position = Vector2(15359, -224)
+
+[node name="Spikes_96_53" parent="Hazards" unique_id=1511133570 instance=ExtResource("18_86oi8")]
+position = Vector2(15391, -224)
+
+[node name="Spikes_96_54" parent="Hazards" unique_id=768411264 instance=ExtResource("18_86oi8")]
+position = Vector2(15423, -224)
+
+[node name="Spikes_96_55" parent="Hazards" unique_id=489286371 instance=ExtResource("18_86oi8")]
+position = Vector2(15734, 63)
+
+[node name="Spikes_96_56" parent="Hazards" unique_id=1549423336 instance=ExtResource("18_86oi8")]
+position = Vector2(15766, 63)
+
+[node name="Spikes_96_57" parent="Hazards" unique_id=1120634162 instance=ExtResource("18_86oi8")]
+position = Vector2(16385, 256)
+
+[node name="Spikes_96_58" parent="Hazards" unique_id=488797122 instance=ExtResource("18_86oi8")]
+position = Vector2(17290, 255)
+
+[node name="Spikes_96_59" parent="Hazards" unique_id=2121380741 instance=ExtResource("18_86oi8")]
+position = Vector2(17258, 255)
+
+[node name="Spikes_96_60" parent="Hazards" unique_id=1679612833 instance=ExtResource("18_86oi8")]
+position = Vector2(17207, -225)
+
+[node name="Spikes_96_61" parent="Hazards" unique_id=779629200 instance=ExtResource("18_86oi8")]
+position = Vector2(17175, -225)
+
+[node name="Spikes_96_62" parent="Hazards" unique_id=327095373 instance=ExtResource("18_86oi8")]
+position = Vector2(17117, -608)
+
+[node name="Spikes_96_63" parent="Hazards" unique_id=409054912 instance=ExtResource("18_86oi8")]
+position = Vector2(17149, -608)
+
+[node name="Spikes_96_64" parent="Hazards" unique_id=1417511117 instance=ExtResource("18_86oi8")]
+position = Vector2(17953, -512)
+
+[node name="Spikes_96_65" parent="Hazards" unique_id=343490081 instance=ExtResource("18_86oi8")]
+position = Vector2(19336, -128)
+
+[node name="Spikes_96_66" parent="Hazards" unique_id=1860965781 instance=ExtResource("18_86oi8")]
+position = Vector2(23560, -992)
 
 [node name="GhostSpawns" type="Node2D" parent="." unique_id=1713326169]
 
@@ -335,4 +619,55 @@ shape = SubResource("RectangleShape2D_a6ynn")
 
 [connection signal="body_entered" from="HiddenZone" to="." method="_on_hidden_zone_body_entered"]
 [connection signal="body_exited" from="HiddenZone" to="." method="_on_hidden_zone_body_exited"]
+[connection signal="body_entered" from="Enemies/PlantEnemy18" to="Enemies/PlantEnemy18" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy19" to="Enemies/PlantEnemy19" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy21" to="Enemies/PlantEnemy21" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy22" to="Enemies/PlantEnemy22" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy23" to="Enemies/PlantEnemy23" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy25" to="Enemies/PlantEnemy25" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy27" to="Enemies/PlantEnemy27" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy29" to="Enemies/PlantEnemy29" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy31" to="Enemies/PlantEnemy31" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy33" to="Enemies/PlantEnemy33" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy34" to="Enemies/PlantEnemy34" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy36" to="Enemies/PlantEnemy36" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy37" to="Enemies/PlantEnemy37" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy38" to="Enemies/PlantEnemy38" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy39" to="Enemies/PlantEnemy39" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy40" to="Enemies/PlantEnemy40" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy41" to="Enemies/PlantEnemy41" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy42" to="Enemies/PlantEnemy42" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy43" to="Enemies/PlantEnemy43" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy44" to="Enemies/PlantEnemy44" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy45" to="Enemies/PlantEnemy45" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy47" to="Enemies/PlantEnemy47" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy48" to="Enemies/PlantEnemy48" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy49" to="Enemies/PlantEnemy49" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy50" to="Enemies/PlantEnemy50" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy51" to="Enemies/PlantEnemy51" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy53" to="Enemies/PlantEnemy53" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy54" to="Enemies/PlantEnemy54" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy55" to="Enemies/PlantEnemy55" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy56" to="Enemies/PlantEnemy56" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy57" to="Enemies/PlantEnemy57" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy58" to="Enemies/PlantEnemy58" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy59" to="Enemies/PlantEnemy59" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy60" to="Enemies/PlantEnemy60" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy61" to="Enemies/PlantEnemy61" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy62" to="Enemies/PlantEnemy62" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy63" to="Enemies/PlantEnemy63" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy64" to="Enemies/PlantEnemy64" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy66" to="Enemies/PlantEnemy66" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy67" to="Enemies/PlantEnemy67" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy68" to="Enemies/PlantEnemy68" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy69" to="Enemies/PlantEnemy69" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy70" to="Enemies/PlantEnemy70" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy71" to="Enemies/PlantEnemy71" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy72" to="Enemies/PlantEnemy72" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy73" to="Enemies/PlantEnemy73" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy74" to="Enemies/PlantEnemy74" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy76" to="Enemies/PlantEnemy76" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy77" to="Enemies/PlantEnemy77" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy79" to="Enemies/PlantEnemy79" method="_on_body_entered"]
+[connection signal="body_entered" from="Enemies/PlantEnemy80" to="Enemies/PlantEnemy80" method="_on_body_entered"]
 [connection signal="body_entered" from="BridgeTrigger" to="." method="_on_bridge_trigger_body_entered"]

@@ -85,12 +85,12 @@ color = Color(0, 0, 0, 1)
 [node name="Label" type="Label" parent="." unique_id=1933941447]
 modulate = Color(1, 1, 1, 0)
 layout_mode = 0
-offset_left = 147.0
+offset_left = 84.0
 offset_top = 157.0
-offset_right = 479.0
+offset_right = 572.0
 offset_bottom = 187.0
 theme_override_font_sizes/font_size = 25
-text = "Juego hecho con 0 peso"
+text = "Juego hecho por estudiantes UTSH"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1349373827]
 modulate = Color(1, 1, 1, 0)

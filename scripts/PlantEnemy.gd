@@ -19,7 +19,7 @@ var _warning := -1.0
 
 func _ready() -> void:
 	add_to_group("enemy")
-	body_entered.connect(_on_body_entered)
+	#body_entered.connect(_on_body_entered)
 	await get_tree().process_frame
 	player = get_tree().get_first_node_in_group("player")
 
