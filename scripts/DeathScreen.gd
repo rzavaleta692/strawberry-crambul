@@ -17,7 +17,7 @@ func _ready() -> void:
 	var who := SceneManager.last_dead_character
 	match who:
 		"character1":
-			label.text = "Personaje 1 ha muerto.\nNo volverá."
+			label.text = "Sofía ha muerto.\nTu la mataste."
 		"character2":
 			label.text = "Personaje 2 ha muerto.\nNo volverá."
 		"secret":

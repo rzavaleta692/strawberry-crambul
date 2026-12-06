@@ -1,28 +1,30 @@
 [gd_scene load_steps=5 format=3 uid="uid://character_select"]
 
-[ext_resource type="Script" path="res://scripts/CharacterSelect.gd" id="1_cs"]
+[ext_resource type="Script" uid="uid://dqnilism00bi4" path="res://scripts/CharacterSelect.gd" id="1_cs"]
 [ext_resource type="PackedScene" path="res://scenes/ui/MenuBackground.tscn" id="2_bg"]
-[ext_resource type="Texture2D" path="res://assets/sprites/ui/menu_scene.png" id="3_scene"]
-[ext_resource type="Texture2D" path="res://assets/sprites/ui/card.png" id="4_card"]
+[ext_resource type="Texture2D" uid="uid://cfaetwdx4wuvf" path="res://assets/sprites/ui/menu_scene.png" id="3_scene"]
+[ext_resource type="Texture2D" uid="uid://ctt8q2uy1s31a" path="res://assets/sprites/ui/card.png" id="4_card"]
 
 [node name="CharacterSelect" type="Control"]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("1_cs")
 
-[node name="MenuBackground" parent="." instance=ExtResource("2_bg")]
+[node name="MenuBackground" parent="." unique_id=1856392759 instance=ExtResource("2_bg")]
 layout_mode = 0
 
-[node name="Scene" type="TextureRect" parent="."]
+[node name="Scene" type="TextureRect" parent="." unique_id=934692472]
 layout_mode = 0
 offset_right = 640.0
 offset_bottom = 360.0
 mouse_filter = 2
 texture = ExtResource("3_scene")
 
-[node name="TitleLabel" type="Label" parent="."]
+[node name="TitleLabel" type="Label" parent="." unique_id=680617833]
 layout_mode = 0
 offset_top = 12.0
 offset_right = 640.0
@@ -34,7 +36,7 @@ theme_override_font_sizes/font_size = 20
 text = "¿Quién entregará la carta?"
 horizontal_alignment = 1
 
-[node name="Cards" type="HBoxContainer" parent="."]
+[node name="Cards" type="HBoxContainer" parent="." unique_id=666068719]
 layout_mode = 0
 offset_left = 8.0
 offset_top = 48.0
@@ -43,18 +45,18 @@ offset_bottom = 264.0
 theme_override_constants/separation = 8
 alignment = 1
 
-[node name="Card1" type="Control" parent="Cards"]
+[node name="Card1" type="Control" parent="Cards" unique_id=2088435317]
 custom_minimum_size = Vector2(116, 216)
 layout_mode = 2
 
-[node name="Bg" type="TextureRect" parent="Cards/Card1"]
+[node name="Bg" type="TextureRect" parent="Cards/Card1" unique_id=1944018483]
 layout_mode = 0
 offset_right = 116.0
 offset_bottom = 216.0
 mouse_filter = 2
 texture = ExtResource("4_card")
 
-[node name="Portrait" type="TextureRect" parent="Cards/Card1"]
+[node name="Portrait" type="TextureRect" parent="Cards/Card1" unique_id=106052820]
 layout_mode = 0
 offset_left = 10.0
 offset_top = 12.0
@@ -64,7 +66,7 @@ mouse_filter = 2
 expand_mode = 1
 stretch_mode = 5
 
-[node name="NameLabel" type="Label" parent="Cards/Card1"]
+[node name="NameLabel" type="Label" parent="Cards/Card1" unique_id=1059920818]
 layout_mode = 0
 offset_top = 142.0
 offset_right = 116.0
@@ -73,7 +75,7 @@ theme_override_colors/font_color = Color(0.45, 0.12, 0.28, 1)
 theme_override_font_sizes/font_size = 14
 horizontal_alignment = 1
 
-[node name="PlayButton" type="Button" parent="Cards/Card1"]
+[node name="PlayButton" type="Button" parent="Cards/Card1" unique_id=1739251999]
 layout_mode = 0
 offset_left = 18.0
 offset_top = 164.0
@@ -82,7 +84,7 @@ offset_bottom = 186.0
 theme_type_variation = &"PillButton"
 text = "Jugar"
 
-[node name="SheetButton" type="Button" parent="Cards/Card1"]
+[node name="SheetButton" type="Button" parent="Cards/Card1" unique_id=486448571]
 layout_mode = 0
 offset_left = 18.0
 offset_top = 190.0
@@ -91,18 +93,18 @@ offset_bottom = 212.0
 theme_type_variation = &"PillButton"
 text = "Hoja"
 
-[node name="Card2" type="Control" parent="Cards"]
+[node name="Card2" type="Control" parent="Cards" unique_id=416731300]
 custom_minimum_size = Vector2(116, 216)
 layout_mode = 2
 
-[node name="Bg" type="TextureRect" parent="Cards/Card2"]
+[node name="Bg" type="TextureRect" parent="Cards/Card2" unique_id=333386056]
 layout_mode = 0
 offset_right = 116.0
 offset_bottom = 216.0
 mouse_filter = 2
 texture = ExtResource("4_card")
 
-[node name="Portrait" type="TextureRect" parent="Cards/Card2"]
+[node name="Portrait" type="TextureRect" parent="Cards/Card2" unique_id=738946443]
 layout_mode = 0
 offset_left = 10.0
 offset_top = 12.0
@@ -112,7 +114,7 @@ mouse_filter = 2
 expand_mode = 1
 stretch_mode = 5
 
-[node name="NameLabel" type="Label" parent="Cards/Card2"]
+[node name="NameLabel" type="Label" parent="Cards/Card2" unique_id=1898426141]
 layout_mode = 0
 offset_top = 142.0
 offset_right = 116.0
@@ -121,7 +123,7 @@ theme_override_colors/font_color = Color(0.45, 0.12, 0.28, 1)
 theme_override_font_sizes/font_size = 14
 horizontal_alignment = 1
 
-[node name="PlayButton" type="Button" parent="Cards/Card2"]
+[node name="PlayButton" type="Button" parent="Cards/Card2" unique_id=1794376315]
 layout_mode = 0
 offset_left = 18.0
 offset_top = 164.0
@@ -130,7 +132,7 @@ offset_bottom = 186.0
 theme_type_variation = &"PillButton"
 text = "Jugar"
 
-[node name="SheetButton" type="Button" parent="Cards/Card2"]
+[node name="SheetButton" type="Button" parent="Cards/Card2" unique_id=1996160103]
 layout_mode = 0
 offset_left = 18.0
 offset_top = 190.0
@@ -139,18 +141,18 @@ offset_bottom = 212.0
 theme_type_variation = &"PillButton"
 text = "Hoja"
 
-[node name="Card3" type="Control" parent="Cards"]
+[node name="Card3" type="Control" parent="Cards" unique_id=565939488]
 custom_minimum_size = Vector2(116, 216)
 layout_mode = 2
 
-[node name="Bg" type="TextureRect" parent="Cards/Card3"]
+[node name="Bg" type="TextureRect" parent="Cards/Card3" unique_id=1921499024]
 layout_mode = 0
 offset_right = 116.0
 offset_bottom = 216.0
 mouse_filter = 2
 texture = ExtResource("4_card")
 
-[node name="PendingLabel" type="Label" parent="Cards/Card3"]
+[node name="PendingLabel" type="Label" parent="Cards/Card3" unique_id=1115430012]
 layout_mode = 0
 offset_left = 10.0
 offset_top = 12.0
@@ -162,18 +164,18 @@ definir."
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Card4" type="Control" parent="Cards"]
+[node name="Card4" type="Control" parent="Cards" unique_id=2048374033]
 custom_minimum_size = Vector2(116, 216)
 layout_mode = 2
 
-[node name="Bg" type="TextureRect" parent="Cards/Card4"]
+[node name="Bg" type="TextureRect" parent="Cards/Card4" unique_id=477493281]
 layout_mode = 0
 offset_right = 116.0
 offset_bottom = 216.0
 mouse_filter = 2
 texture = ExtResource("4_card")
 
-[node name="PendingLabel" type="Label" parent="Cards/Card4"]
+[node name="PendingLabel" type="Label" parent="Cards/Card4" unique_id=1311310953]
 layout_mode = 0
 offset_left = 10.0
 offset_top = 12.0
@@ -185,18 +187,18 @@ definir."
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Card5" type="Control" parent="Cards"]
+[node name="Card5" type="Control" parent="Cards" unique_id=983215063]
 custom_minimum_size = Vector2(116, 216)
 layout_mode = 2
 
-[node name="Bg" type="TextureRect" parent="Cards/Card5"]
+[node name="Bg" type="TextureRect" parent="Cards/Card5" unique_id=488381075]
 layout_mode = 0
 offset_right = 116.0
 offset_bottom = 216.0
 mouse_filter = 2
 texture = ExtResource("4_card")
 
-[node name="Portrait" type="TextureRect" parent="Cards/Card5"]
+[node name="Portrait" type="TextureRect" parent="Cards/Card5" unique_id=591137980]
 layout_mode = 0
 offset_left = 10.0
 offset_top = 12.0
@@ -206,7 +208,7 @@ mouse_filter = 2
 expand_mode = 1
 stretch_mode = 5
 
-[node name="NameLabel" type="Label" parent="Cards/Card5"]
+[node name="NameLabel" type="Label" parent="Cards/Card5" unique_id=2003503102]
 layout_mode = 0
 offset_top = 142.0
 offset_right = 116.0
@@ -215,7 +217,7 @@ theme_override_colors/font_color = Color(0.45, 0.12, 0.28, 1)
 theme_override_font_sizes/font_size = 14
 horizontal_alignment = 1
 
-[node name="PlayButton" type="Button" parent="Cards/Card5"]
+[node name="PlayButton" type="Button" parent="Cards/Card5" unique_id=1045589115]
 layout_mode = 0
 offset_left = 18.0
 offset_top = 164.0
@@ -224,7 +226,7 @@ offset_bottom = 186.0
 theme_type_variation = &"PillButton"
 text = "Jugar"
 
-[node name="SheetButton" type="Button" parent="Cards/Card5"]
+[node name="SheetButton" type="Button" parent="Cards/Card5" unique_id=1299963637]
 layout_mode = 0
 offset_left = 18.0
 offset_top = 190.0
@@ -233,7 +235,7 @@ offset_bottom = 212.0
 theme_type_variation = &"PillButton"
 text = "Hoja"
 
-[node name="StatusLabel" type="Label" parent="."]
+[node name="StatusLabel" type="Label" parent="." unique_id=952659067]
 layout_mode = 0
 offset_top = 268.0
 offset_right = 640.0
@@ -244,7 +246,7 @@ theme_override_constants/outline_size = 6
 text = "Fresas encontradas: 0/2"
 horizontal_alignment = 1
 
-[node name="BackButton" type="Button" parent="."]
+[node name="BackButton" type="Button" parent="." unique_id=244017683]
 layout_mode = 0
 offset_left = 252.0
 offset_top = 300.0
