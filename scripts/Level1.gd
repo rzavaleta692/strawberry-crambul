@@ -1,7 +1,6 @@
 extends Node2D
 # Nivel 1 — Plataformas 2D lateral (entorno rural)
-# Recorrido de plataformas con paraguas. Al final, en la zona elevada, se ve
-# la casa de la carpintera pero el puente colgante ha desaparecido.
+# Recorrido de plataformas con paraguas, reconstruido siguiendo la grabación.
 
 @export var character1_scene: PackedScene
 @export var secret_scene: PackedScene
@@ -9,20 +8,10 @@ extends Node2D
 ## Tamaño del nivel en pixeles (límites de la cámara)
 @export var level_size := Vector2i(25600, 800)
 @export var level_top := -1200
-## Cuánto se desplaza la cámara para mostrar la casa de la carpintera
-@export var bridge_view_offset := 600.0
-
 const INTRO_TEXT := "Entrega tu carta de confesión a la carpintera que vive en la colina."
-const BRIDGE_TEXTS := [
-	"El puente colgante está roto, pero aún quedan tablones.",
-	"Salta con cuidado para cruzar.",
-	"El camino continúa más allá de la colina.",
-]
 
 var player: CharacterBody2D = null
 var camera: Camera2D = null
-var _bridge_seen := false
-
 @onready var hud: CanvasLayer = $HUD
 @onready var hidden_cover: TileMapLayer = $HiddenCover
 
@@ -80,22 +69,3 @@ func _on_hidden_zone_body_entered(body: Node) -> void:
 func _on_hidden_zone_body_exited(body: Node) -> void:
 	if body.is_in_group("player"):
 		create_tween().tween_property(hidden_cover, "modulate:a", 1.0, 0.3)
-
-func _on_bridge_trigger_body_entered(body: Node) -> void:
-	if _bridge_seen or not body.is_in_group("player"):
-		return
-	_bridge_seen = true
-	# Escena 4: el camino bloqueado
-	player.controls_enabled = false
-	AudioManager.stop_music(1.5)
-	AudioManager.play_sfx("bridge")
-	var tween := create_tween().set_trans(Tween.TRANS_SINE)
-	tween.tween_property(camera, "offset:x", bridge_view_offset, 2.0)
-	await tween.finished
-	for text in BRIDGE_TEXTS:
-		await hud.show_message(text, 2.5)
-	tween = create_tween().set_trans(Tween.TRANS_SINE)
-	tween.tween_property(camera, "offset:x", 0.0, 1.5)
-	await tween.finished
-	player.controls_enabled = true
-	AudioManager.play_music("level1", 2.0)
