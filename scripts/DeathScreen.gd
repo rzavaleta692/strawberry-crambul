@@ -69,4 +69,7 @@ func _show_body(body_img_path: String) -> void:
 		.from(Color(1, 0, 0, 0.85))
 
 func _on_timer_timeout() -> void:
+	var id := SceneManager.last_dead_character
+	if id in ["character1", "character2", "secret"]:
+		GameData.restart_character_for_retry(id)
 	SceneManager.go_to_main_menu()

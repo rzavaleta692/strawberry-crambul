@@ -23,6 +23,7 @@ var _bridge_seen := false
 @onready var hidden_cover: TileMapLayer = $HiddenCover
 
 func _ready() -> void:
+	_complete_video_cliff_section()
 	_spawn_player()
 	_spawn_ghosts()
 
@@ -36,6 +37,38 @@ func _ready() -> void:
 
 	AudioManager.play_music("level1")
 	hud.show_message(INTRO_TEXT, 4.0)
+
+func _complete_video_cliff_section() -> void:
+	# El terreno de esta parte llega hasta el fondo y continúa con las cuatro
+	# plataformas escalonadas que se ven en el recorrido del video.
+	var ground: TileMapLayer = $Ground
+	_extend_soil_to_level_bottom(ground, 0, 50)
+	_extend_soil_to_level_bottom(ground, 150, 171)
+
+	# El tablón donde llega el jugador está en (5408, 160). Ponemos la salida
+	# inmediatamente a su derecha y 64 px arriba; el siguiente tablón se enlaza
+	# con solape para que la ruta ascendente sea visible y alcanzable.
+	_add_video_platform(ground, 171, 10, 3)
+	_add_video_platform(ground, 173, 3, 4)
+	_add_video_platform(ground, 175, 2, 4)
+
+	# Completa el escalón de tierra bajo la bajada, sin cubrir el hueco del salto.
+	for x in [150, 151]:
+		ground.set_cell(Vector2i(x, 12), 0, Vector2i(0, 0))
+		for y in range(13, 20):
+			ground.set_cell(Vector2i(x, y), 0, Vector2i(3, 0))
+
+func _extend_soil_to_level_bottom(ground: TileMapLayer, start_x: int, end_x: int) -> void:
+	for x in range(start_x, end_x):
+		var bottom_cell := Vector2i(x, 19)
+		if ground.get_cell_source_id(bottom_cell) == -1:
+			continue
+		for y in range(20, 36):
+			ground.set_cell(Vector2i(x, y), 0, Vector2i(3, 0))
+
+func _add_video_platform(ground: TileMapLayer, start_cell_x: int, cell_y: int, width_cells: int) -> void:
+	for x in range(start_cell_x, start_cell_x + width_cells):
+		ground.set_cell(Vector2i(x, cell_y), 0, Vector2i(2, 0))
 
 func _spawn_player() -> void:
 	var scene := secret_scene if SceneManager.current_character == "secret" else character1_scene

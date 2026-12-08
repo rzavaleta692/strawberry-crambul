@@ -22,6 +22,13 @@ func kill_character(id: String) -> void:
 	lives[id] = 0
 	save_game()
 
+func restart_character_for_retry(id: String) -> void:
+	# Después de la pantalla de muerte, el video vuelve al menú y permite
+	# elegir de nuevo al mismo personaje con sus tres vidas.
+	dead_characters.erase(id)
+	lives[id] = MAX_LIVES
+	save_game()
+
 func get_lives(id: String) -> int:
 	return int(lives.get(id, MAX_LIVES))
 
