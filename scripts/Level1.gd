@@ -44,6 +44,14 @@ func _complete_video_cliff_section() -> void:
 	var ground: TileMapLayer = $Ground
 	_extend_soil_to_level_bottom(ground, 0, 50)
 	_extend_soil_to_level_bottom(ground, 150, 171)
+	# En la salida final, las plataformas originales quedan separadas por casi
+	# media pantalla. Intercalamos apoyos siguiendo la misma subida para que el
+	# siguiente salto siempre quede visible y al alcance.
+	_add_video_platform(ground, 723, 19, 4)
+	_add_video_platform(ground, 737, 16, 4)
+	_add_video_platform(ground, 751, 12, 4)
+	_add_video_platform(ground, 765, 8, 4)
+	_add_video_platform(ground, 779, 9, 4)
 
 	# El tablón donde llega el jugador está en (5408, 160). Ponemos la salida
 	# inmediatamente a su derecha y 64 px arriba; el siguiente tablón se enlaza
