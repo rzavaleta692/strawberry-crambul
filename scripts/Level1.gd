@@ -44,6 +44,10 @@ func _complete_video_cliff_section() -> void:
 	var ground: TileMapLayer = $Ground
 	_extend_soil_to_level_bottom(ground, 0, 50)
 	_extend_soil_to_level_bottom(ground, 150, 171)
+	# Tablones que faltan en el tramo señalado en el editor, siguiendo las dos
+	# marcas rojas de la captura.
+	_add_video_platform(ground, 220, 13, 6)
+	_add_video_platform(ground, 237, 15, 4)
 	# En la salida final, las plataformas originales quedan separadas por casi
 	# media pantalla. Intercalamos apoyos siguiendo la misma subida para que el
 	# siguiente salto siempre quede visible y al alcance.
