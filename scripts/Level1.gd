@@ -48,14 +48,6 @@ func _complete_video_cliff_section() -> void:
 	# marcas rojas de la captura.
 	_add_video_platform(ground, 220, 13, 6)
 	_add_video_platform(ground, 237, 15, 4)
-	# En la salida final, las plataformas originales quedan separadas por casi
-	# media pantalla. Intercalamos apoyos siguiendo la misma subida para que el
-	# siguiente salto siempre quede visible y al alcance.
-	_add_video_platform(ground, 723, 19, 4)
-	_add_video_platform(ground, 737, 16, 4)
-	_add_video_platform(ground, 751, 12, 4)
-	_add_video_platform(ground, 765, 8, 4)
-	_add_video_platform(ground, 779, 9, 4)
 
 	# El tablón donde llega el jugador está en (5408, 160). Ponemos la salida
 	# inmediatamente a su derecha y 64 px arriba; el siguiente tablón se enlaza
