@@ -6,11 +6,19 @@ extends Node2D
 @export var secret_scene: PackedScene
 @export var ghost_scene: PackedScene
 ## Tamaño del nivel en pixeles (límites de la cámara)
-@export var level_size := Vector2i(4800, 640)
+@export var level_size := Vector2i(26240, 2048)
+@export var level_top := -512
+@export var bridge_view_offset := 600.0
 const INTRO_TEXT := "Entrega tu carta de confesión a la carpintera que vive en la colina."
+const BRIDGE_TEXTS := [
+	"A lo lejos se ve la casa de la carpintera...",
+	"Pero el puente colgante... ha desaparecido.",
+	"No hay forma de cruzar.",
+]
 
 var player: CharacterBody2D = null
 var camera: Camera2D = null
+var _bridge_seen := false
 @onready var hud: CanvasLayer = $HUD
 @onready var hidden_cover: TileMapLayer = $HiddenCover
 
@@ -49,7 +57,7 @@ func _spawn_player() -> void:
 	else:
 		# Si no encuentra el suelo, usa el valor por defecto
 		camera.limit_left = 0
-		camera.limit_top = 0
+		camera.limit_top = level_top
 		camera.limit_right = level_size.x
 		camera.limit_bottom = level_size.y
 
@@ -81,3 +89,21 @@ func _on_hidden_zone_body_entered(body: Node) -> void:
 func _on_hidden_zone_body_exited(body: Node) -> void:
 	if body.is_in_group("player"):
 		create_tween().tween_property(hidden_cover, "modulate:a", 1.0, 0.3)
+
+func _on_bridge_trigger_body_entered(body: Node) -> void:
+	if _bridge_seen or not body.is_in_group("player"):
+		return
+	_bridge_seen = true
+	player.controls_enabled = false
+	AudioManager.stop_music(1.5)
+	AudioManager.play_sfx("bridge")
+	var tween := create_tween().set_trans(Tween.TRANS_SINE)
+	tween.tween_property(camera, "offset:x", bridge_view_offset, 2.0)
+	await tween.finished
+	for text in BRIDGE_TEXTS:
+		await hud.show_message(text, 2.5)
+	tween = create_tween().set_trans(Tween.TRANS_SINE)
+	tween.tween_property(camera, "offset:x", 0.0, 1.5)
+	await tween.finished
+	player.controls_enabled = true
+	AudioManager.play_music("level1", 2.0)
