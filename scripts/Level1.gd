@@ -49,12 +49,11 @@ func _complete_video_cliff_section() -> void:
 	# inmediatamente a su derecha y 64 px arriba; el siguiente tablón se enlaza
 	# con solape para que la ruta ascendente sea visible y alcanzable.
 	_add_video_platform(ground, 171, 10, 3)
-	# La captura del juego muestra que el jugador llega a una repisa inferior
-	# junto al muro, pero faltan escalones entre esa repisa y el tablón de salida.
-	# Los dejamos solapados y con 64 px de desnivel para que la ruta se vea clara.
-	_add_video_platform(ground, 172, 13, 3)
-	_add_video_platform(ground, 172, 11, 3)
-	_add_video_platform(ground, 172, 9, 3)
+	# Escalones ascendentes pegados a la columna: los intentos anteriores quedaron
+	# debajo de la ruta. Cada salto sube 64 px y el último llega a la repisa.
+	_add_video_platform(ground, 172, 8, 3)
+	_add_video_platform(ground, 172, 6, 3)
+	_add_video_platform(ground, 172, 4, 3)
 	_add_video_platform(ground, 173, 3, 4)
 	_add_video_platform(ground, 175, 2, 4)
 
