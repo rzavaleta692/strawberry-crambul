@@ -7,15 +7,16 @@ extends Node2D
 @export var secret_scene: PackedScene
 @export var ghost_scene: PackedScene
 ## Tamaño del nivel en pixeles (límites de la cámara)
-@export var level_bounds := Rect2i(0, -1200, 25600, 2000)
+@export var level_size := Vector2i(25600, 800)
+@export var level_top := -1200
 ## Cuánto se desplaza la cámara para mostrar la casa de la carpintera
 @export var bridge_view_offset := 600.0
 
 const INTRO_TEXT := "Entrega tu carta de confesión a la carpintera que vive en la colina."
 const BRIDGE_TEXTS := [
-	"A lo lejos se ve la casa de la carpintera...",
-	"Pero el puente colgante... ha desaparecido.",
-	"No hay forma de cruzar.",
+	"El puente colgante está roto, pero aún quedan tablones.",
+	"Salta con cuidado para cruzar.",
+	"El camino continúa más allá de la colina.",
 ]
 
 var player: CharacterBody2D = null
@@ -47,10 +48,10 @@ func _spawn_player() -> void:
 	add_child(player)
 
 	camera = Camera2D.new()
-	camera.limit_left = level_bounds.position.x
-	camera.limit_top = level_bounds.position.y
-	camera.limit_right = level_bounds.end.x
-	camera.limit_bottom = level_bounds.end.y
+	camera.limit_left = 0
+	camera.limit_top = level_top
+	camera.limit_right = level_size.x
+	camera.limit_bottom = level_size.y
 	camera.position_smoothing_enabled = true
 	camera.position_smoothing_speed = 6.0
 	camera.position.y = -32
